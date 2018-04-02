@@ -1,1 +1,1 @@
-Welcome to the muji-apama-deploy wiki!
+Welcome to the deploy wiki!
